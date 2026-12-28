@@ -96,5 +96,10 @@ python desktop_app.py
 ## Project Purpose
 The main purpose of this project is to demonstrate how machine learning and image processing can be used to classify fruits based on their freshness.
 
-## Author
+## Authors / Group Members
+
+- Member 1: [Pakiza Talib]
+- Member 2: [Adeeba Asif]
+- Member 3: [Rabiqa Talib]
+
 Developed as an academic machine learning project.
